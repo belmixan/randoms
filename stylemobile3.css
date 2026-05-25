@@ -1,0 +1,13 @@
+@media(max-width: 900px) {
+    .sea {
+        width: 100vw;
+    }
+    main {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+    #heading {
+        font-size: 32px;
+        text-align: center;
+    }
+}

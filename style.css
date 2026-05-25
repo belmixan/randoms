@@ -1,0 +1,194 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.page1{
+    .page1a {
+        width: fit-content;
+        margin: 0 auto;
+        img {
+            padding: 6%;
+            width: 47vw;
+        }
+        p {
+            font-size: 52px;
+            text-align: center;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+}
+}
+
+.page2{
+    background: white;
+    padding-left: 12.5%;
+    position: relative;
+    h {
+        font-size: 38px;
+    }
+    p {
+        font-size: 32px;
+    }
+}
+
+.content1 {
+    background: grey;
+    padding: 15px;
+}
+
+.left {
+    width: 60vw;
+    
+}
+
+.image {
+    width: fit-content;
+    margin: 0 auto;
+    img {
+        height: 42vh;
+        left: 0;
+        top: 0;  
+    }
+}
+
+.right {
+    background: rgb(121, 20, 20);
+    position: absolute;
+    font-size: 35px;
+    padding: 15px;
+    top: 4.7em;
+    left: 41vw;
+    width: 50vw;
+    height: 8em;
+}
+
+.button {
+    a {
+        text-decoration: none;
+        color: black;
+        font-size: 32px;
+    }
+    background-color: rgb(117, 9, 9);
+    width: fit-content;
+    margin: 21px auto;
+    padding: 21px;
+}
+
+.page3 {
+    h1 {
+        text-align: center;
+    }
+    &>img{
+        width: 40vw;
+        margin: 0 auto;
+        object-fit: contain;
+        display: block;
+    }
+}
+
+.block1 {
+    display: flex;
+    justify-content: space-around;
+    justify-items: center;
+    font-size: 32px;
+    img {
+        width: 30vw;
+    }
+    p {
+        width: 50vw;
+    }
+    span {
+        font-weight: 800;
+    }
+    em {
+        display: block;
+        background: grey;
+        padding: 15px;
+    }
+}
+
+.button2 a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 38px;
+}
+
+.button2 {
+    background: rgb(215, 208, 208);
+    width: fit-content;
+    padding: 10px;
+    margin: 20px auto;
+}
+
+.button2b a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 38px;
+}
+
+.button2b {
+    background: rgb(215, 208, 208);
+    width: fit-content;
+    padding: 10px;
+    margin: 20px auto;
+}
+
+.sea {
+    width: 98vw;
+    height: 80vh;
+    padding-top: 14vw;
+}
+
+.page4 {
+    h1 {
+        font-size: 90px;
+        padding: 1vw;
+    }
+    hr {
+        border: 1.5px solid rgb(66, 59, 59)  ;
+    }
+}
+
+.chill {
+    background: url("6(1).png");
+    width: 300px;
+    height: 180px;
+    background-size: 100% 100%;
+    p {padding: 85px 95px;}
+    color: rgb(243, 243, 243);
+}
+
+.assosiation {
+    background: url("7.png");
+    width: 300px;
+    height: 180px;
+    background-size: 100% 100%;
+    p {padding: 35px 50px;}
+    .drop {padding: 25px 50px;}
+}
+
+.symb {
+    background: url("8.png");
+    width: 300px;
+    height: 180px;
+    background-size: 100% 100%;
+    p {padding: 10px 10px; }
+    h2{font-weight: 8px;
+    padding: 0 0 0 8px;}
+}
+
+.poem {
+    background: url("9.png");
+    width: 300px;
+    height: 108px;
+    background-size: 100% 100%;
+    p {padding: 15px 15px; font-size: 17px;}
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    padding: 0 20%;
+}

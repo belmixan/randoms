@@ -1,0 +1,32 @@
+@media (max-width: 790px) {
+    #privet {
+        width: 100vw;
+    }
+    .content1 {
+        width: 100vw;
+    }
+    .image {
+        width: 100vw;
+        img {
+            width: 100%;
+        }
+    }
+    .right {
+        width: 100vw;
+        position: relative; 
+        top: 0;
+        left: 0;
+        height: fit-content;
+    }
+}
+
+@media (max-width: 900px) {
+    .block1 img {
+       display: none;
+    }
+    .block1 p {
+        width: 100vw;
+        display: block;
+    }
+
+}
